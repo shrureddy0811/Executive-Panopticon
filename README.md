@@ -12,10 +12,13 @@ Technologies Used
 - Matplotlib
 - Scikit-learn
 - Jupyter Notebook
+
+
 Project Files
 - Executive_Panopticon_Proctoring.ipynb – Main project implementation.
 - system_events (1) (1).csv – System events dataset.
 - video_telemetry (1) (1).csv – Video telemetry dataset.
+
 How to Run
 1. Install Python.
 2. Install the required libraries.
